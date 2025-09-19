@@ -1,0 +1,231 @@
+[
+    {
+        "id": 9,
+        "name": "Muset",
+        "desc": "Muset by ElifAI is an innovative AI tool designed to enhance your creative process by generating visual content.",
+        "url": "https://example.com/tool/muset",
+        "tags": [
+            "Marketing",
+            "Designers",
+            "Business"
+        ],
+        "views": 7722,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734800000000,
+        "pricing": "Free",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758163802843-Screenshot%202025-09-18%20094950.png"
+    },
+    {
+        "id": 10,
+        "name": "PDF to Video",
+        "desc": "PDFtoVideo.ai is an innovative AI-powered tool that seamlessly converts static PDF documents into engaging videos.",
+        "url": "https://example.com/tool/pdf-to-video",
+        "tags": [
+            "Content creators",
+            "Marketing"
+        ],
+        "views": 6544,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734700000000,
+        "pricing": "Freemium",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758162334379-Screenshot%202025-09-18%20092513.png"
+    },
+    {
+        "id": 11,
+        "name": "LLM Pulse",
+        "desc": "LLMPulse.ai is an AI-powered platform designed to provide in-depth insights and analytics on large language models.",
+        "url": "https://example.com/tool/llm-pulse",
+        "tags": [
+            "Development",
+            "Data analysis",
+            "Business"
+        ],
+        "views": 4323,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734600000000,
+        "pricing": "Subscription",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758162057844-Screenshot%202025-09-18%20091952.png"
+    },
+    {
+        "id": 12,
+        "name": "Instracker.io",
+        "desc": "Instracker is an advanced analytics and performance tracking platform designed to help Instagram creators grow their audience.",
+        "url": "https://example.com/tool/instracker",
+        "tags": [
+            "Influencers",
+            "Brand",
+            "Social media"
+        ],
+        "views": 5542,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734500000000,
+        "pricing": "Freemium",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758161709944-Screenshot%202025-09-18%20091426.png"
+    },
+    {
+        "id": 13,
+        "name": "Ideogram",
+        "desc": "Ideogram AI is a creative AI platform designed to help individuals and businesses generate visual content effortlessly.",
+        "url": "https://example.com/tool/ideogram",
+        "tags": [
+            "Marketing",
+            "Designers",
+            "Business"
+        ],
+        "views": 8765,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734400000000,
+        "pricing": "Free",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758161340369-Screenshot%202025-09-18%20090821.png"
+    },
+    {
+        "id": 14,
+        "name": "Bricks",
+        "desc": "The Bricks is a cutting-edge AI-powered real estate platform designed to transform the way property is marketed and sold.",
+        "url": "https://example.com/tool/bricks",
+        "tags": [
+            "Development"
+        ],
+        "views": 9872,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734300000000,
+        "pricing": "Free trial",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758075936396-Screenshot%202025-09-17%20092522.png"
+    },
+    {
+        "id": 15,
+        "name": "AMIS OneAI",
+        "desc": "AMIS OneAI by MISA is a comprehensive AI-powered business management platform designed to help enterprises optimize operations.",
+        "url": "https://example.com/tool/amis-oneai",
+        "tags": [
+            "Finance",
+            "Business",
+            "Sales",
+            "Marketing"
+        ],
+        "views": 3764,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734200000000,
+        "pricing": "Subscription",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758075658276-Screenshot%202025-09-17%20092029.png"
+    },
+    {
+        "id": 16,
+        "name": "Quarkle",
+        "desc": "Quarkle.ai is an innovative AI-powered design assistant that revolutionizes the way individuals and businesses create content.",
+        "url": "https://example.com/tool/quarkle",
+        "tags": [
+            "Startup",
+            "Marketing",
+            "Content creators",
+            "Education"
+        ],
+        "views": 6722,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734100000000,
+        "pricing": "Freemium",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758075423479-Screenshot%202025-09-17%20091647.png"
+    },
+    {
+        "id": 17,
+        "name": "JotBot",
+        "desc": "MyJotBot is an AI-powered writing assistant designed to help users generate high-quality content quickly and easily.",
+        "url": "https://example.com/tool/jotbot",
+        "tags": [
+            "Startup",
+            "Marketing",
+            "Content Creators",
+            "Business"
+        ],
+        "views": 3342,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1734000000000,
+        "pricing": "Free",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758075142603-Screenshot%202025-09-17%20091204.png"
+    },
+  {
+        "id": 18,
+        "name": "Luma AI",
+        "desc": "Luma Labs is an innovative AI-powered platform designed to revolutionize the way users create, capture, and share 3D content.",
+        "url": "https://example.com/tool/luma-ai",
+        "tags": [
+            "Education",
+            "Startup",
+            "Marketing",
+            "Design"
+        ],
+        "views": 4453,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1733900000000,
+        "pricing": "Free trial",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1758074530579-Screenshot%202025-09-17%20090030.png"
+    },
+    {
+        "id": 19,
+        "name": "Vidu AI",
+        "desc": "Vidu is a cutting-edge AI-powered video creation and editing platform designed to simplify the process of content production.",
+        "url": "https://example.com/tool/vidu-ai",
+        "tags": [
+            "Marketing",
+            "Education",
+            "Business"
+        ],
+        "views": 5464,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1733800000000,
+        "pricing": "Freemium",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1757736335157-Screenshot%202025-09-13%20110516.png"
+    },
+    {
+        "id": 20,
+        "name": "Devik",
+        "desc": "Devik AI is an advanced AI-powered platform designed to assist developers, engineers, and tech enthusiasts with smarter workflows.",
+        "url": "https://example.com/tool/devik",
+        "tags": [
+            "Freelancer",
+            "Education",
+            "Startup"
+        ],
+        "views": 3687,
+        "favCount": 0,
+        "used": 0,
+        "createdAt": 1733700000000,
+        "pricing": "Subscription",
+        "elite": false,
+        "trending": false,
+        "thumb": "https://d1imcxa2q50kmu.cloudfront.net/compressed-screenshots/1757735915656-Screenshot%202025-09-13%20105811.png"
+    }
+]
